@@ -1,4 +1,6 @@
-## Welcome to the Youtube-Sync Wiki!
+# Welcome to the Youtube-Sync Wiki!
+
+## About the Project
 
 Youtube-Sync is a project that aims to sync up video streams to allow students at the University of Illinois to view prerecorded lectures together in real time. This project uses the Video.js API.
 
