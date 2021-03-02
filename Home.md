@@ -11,3 +11,4 @@ Future features include websockets functionality to reduce server load and a bui
 ## Wiki Table of Contents
 ### Code Documentation
 * [app.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/app.py) - main Python script to run Flask webserver, handle websockets request, and manage users
+* [logger.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/logger.py) - Python script to handle logging data to a .log file
