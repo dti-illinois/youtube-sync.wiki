@@ -9,5 +9,5 @@ As of now, the video player can support up to 4 people watching at the same time
 Future features include websockets functionality to reduce server load and a built-in chat.
 
 ## Wiki Table of Contents
-### Documentation
+### Code Documentation
 * app.py
