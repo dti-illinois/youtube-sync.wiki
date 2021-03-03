@@ -50,6 +50,8 @@ Username requirements are:
 
 **HandleMessage(message)**
 
+The HandleMessage function is called on
+
 **WebSocketsConnect()**
 
 **WebSocketsDisconnect()**
