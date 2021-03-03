@@ -23,3 +23,11 @@ When a host requests to join, the server will first check if there is already an
 * Alert the host user that their request was approved
 * Save their SID to the host_sid variable
 * Set the role and username for this user in the users variable
+
+### Host Video Data
+
+Host video data is sent when the host user performs an action that changes the state of their video player (like pausing, resuming, or skipping). The server will send the new data to all guest users.
+
+### Guest Video Data
+
+Guest video data is sent when a guest user performs an action that changes the state of their video player (like pausing, resuming, or skipping). The server will send the new data to all users.
