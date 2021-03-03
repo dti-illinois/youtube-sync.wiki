@@ -50,7 +50,7 @@ Username requirements are:
 
 **HandleMessage(message)**
 
-The HandleMessage function is called on
+The HandleMessage function is called when the server receives a WebSockets message. See the [HandleMessage wiki page](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/The-HandleMessage-function) for further documentation
 
 **WebSocketsConnect()**
 
