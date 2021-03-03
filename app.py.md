@@ -22,3 +22,16 @@ app.py is the main Python script that is used for the following tasks:
 ### The users variable
 
 ### Methods in app.py
+**Reset()**
+
+**CurrentHostCheck()**
+
+**CheckIfHost(webRequest, message)**
+
+**ValidateUsername(username, role)**
+
+**HandleMessage(message)**
+
+**WebSocketsConnect()**
+
+**WebSocketsDisconnect()**
