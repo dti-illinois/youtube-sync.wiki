@@ -19,5 +19,6 @@ app.py is the main Python script that is used for the following tasks:
 * url - the URL of the YouTube video that is currently being played
 * changing_host - If there is currently a host promotion in progress, this is set to True, which allows users to bypass certain checks before joining.
 
-### Methods in app.py
+### The users variable
 
+### Methods in app.py
