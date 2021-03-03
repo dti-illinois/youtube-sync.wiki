@@ -15,3 +15,11 @@ When a guest requests to join, the server will first check if there is a host in
 * Send the user the current YouTube video URL
 * Alert all current users that someone has joined
 * Set the role and username for this user in the users variable
+
+#### Host Join Requests
+
+When a host requests to join, the server will first check if there is already an existing host. If not, the server will next validate the host's username using the [ValidateUsername](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/app.py#methods-in-apppy) function. If this returns True, the server will let the host into the session and perform the following tasks:
+
+* Alert the host user that their request was approved
+* Save their SID to the host_sid variable
+* Set the role and username for this user in the users variable
