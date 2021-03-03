@@ -1,1 +1,17 @@
-h
+### Description
+
+The HandleMessage function is called when the server receives a WebSockets message. This wiki page outlines the different message types that will be received and the actions that can be taken.
+
+### Join Requests
+
+Join requests are sent when a user is requesting to join a session
+
+#### Guest Join Requests
+
+When a guest requests to join, the server will first check if there is a host in the session. If there is not, the request will be denied. If there is a host, the server will next validate the username using the [ValidateUsername](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/app.py#methods-in-apppy) function. If this returns True, the user will be let in to the session. If False, the request will be denied with the reason specified by the ValidateUsername function. If a user is let into the session, the server will perform the following tasks:
+
+* Alert the user that their request was approved
+* Send the user the chat history
+* Send the user the current YouTube video URL
+* Alert all current users that someone has joined
+* Set the role and username for this user in the users variable
