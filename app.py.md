@@ -64,3 +64,5 @@ The HandleMessage function is called when the server receives a WebSockets messa
 The WebSocketsConnect function is called when a WebSockets client connects to the server. This function will log the event, store the user's SID in the users list, and return a message to the client telling them that the connection was successful.
 
 **WebSocketsDisconnect()**
+
+The WebSocketsDisconnect function is called when a WebSockets client disconnects from the server. The function will log the event. If the leaving user was a guest, it will alert other users in the session that the user has left. If they were a host, the session will be shut down and all users will be kicked.
