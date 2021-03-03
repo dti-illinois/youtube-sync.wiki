@@ -32,9 +32,21 @@ The Reset() function takes no arguments and will reset the current session. The 
 
 **CurrentHostCheck()**
 
+The CurrentHostCheck routes the '/current-host-check' page and returns True or False based on if there is currently a user hosting the session
+
 **CheckIfHost(webRequest, message)**
 
+The CheckIfHost function takes a webRequest and a message object and verifies that the SID of the sender of the webRequest matches the SID of the known host. If there is a mismatch, the function will report this infraction to the server log.
+
 **ValidateUsername(username, role)**
+
+The ValidateUsername function takes a username and a desired role and returns True if the username requirements have been met or False if they have not been met.
+
+Username requirements are:
+* Username must be >= 20 characters in length
+* The username cannot contain the following characters: <>()
+* The username cannot be blank
+* The username cannot have already been taken by another user
 
 **HandleMessage(message)**
 
