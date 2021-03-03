@@ -1,4 +1,7 @@
-[h](#methods-in-apppy)
+### Table of Contents
+* [Description](#description)
+* [Libraries and Code referenced by app.py](#libraries-and-code-referenced-by-apppy)
+* [Methods in app.py](#methods-in-apppy)
 
 ### Description
 
