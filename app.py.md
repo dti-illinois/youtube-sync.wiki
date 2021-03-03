@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Description](#description)
 * [Libraries and Code referenced by app.py](#libraries-and-code-referenced-by-apppy)
+* [Variables used in app.py](#variables-used-in-apppy)
 * [Methods in app.py](#methods-in-apppy)
 
 ### Description
