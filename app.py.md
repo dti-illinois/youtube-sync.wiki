@@ -23,6 +23,7 @@ app.py is the main Python script that is used for the following tasks:
 
 ### Methods in app.py
 **Reset()**
+The Reset() function takes no arguments and will reset the current session. The following variables will be set to their initial values: users, host_sid, chat_history, and url
 
 **CurrentHostCheck()**
 
