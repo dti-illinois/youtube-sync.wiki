@@ -9,3 +9,5 @@ The name of the current .log file is determined using the Python strftime() func
 ### The log() function
 
 The log() function takes two arguments: the message to log as a string and an optional webRequest object. If no webRequest is provided, the function will log using the following structure: "[21:02:17] An example log message". If a webRequest is provided, the function will log using the following structure: "[21:02:17, 127.0.0.1, D6WUKmYjmPKYgdtaAAAB]: An example log message", with "127.0.0.1" being replaced with the IP address of the client and "D6WUKmYjmPKYgdtaAAAB" being replaced with the SID of the client, if applicable. If there is no SID available (e.g. if the user hasn't connected to WebSockets yet), the SID field will be left blank and the message formatted accordingly.
+
+Once the message has been formatted by the function, the contents will be written to the Python console output and added to a new line in the current .log file.
