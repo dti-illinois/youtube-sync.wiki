@@ -11,5 +11,13 @@ app.py is the main Python script that is used for the following tasks:
 * SocketIO, send, and emit imported from the Flask_SocketIO library - used for WebSockets communication
 * log() function imported from [logger.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/logger.py) - used for logging data to the console output and a .log file.
 
+### Variables used in app.py
+
+* users - stores information about the current users in the video session. See the below section on the users variable for further documentation
+* host_sid - the SID of the host user
+* chat_history - stores a list of all previously sent chat messages. This is used when a new user joins the session, allowing them to view previous messages.
+* url - the URL of the YouTube video that is currently being played
+* changing_host - If there is currently a host promotion in progress, this is set to True, which allows users to bypass certain checks before joining.
+
 ### Methods in app.py
 
