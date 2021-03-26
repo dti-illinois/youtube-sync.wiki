@@ -31,3 +31,23 @@ Host video data is sent when the host user performs an action that changes the s
 ### Guest Video Data
 
 Guest video data is sent when a guest user performs an action that changes the state of their video player (like pausing, resuming, or skipping). The server will send the new data to all users.
+
+### User Kick Requests
+
+When the server receives a user kick request, it will verify that the sender of the message was the host and if so, alert the specified user that they have been kicked from the session
+
+### User Promotion Requests
+
+When the server receives a user promotion request, it will verify that the sender of the message was the host and if so, promote the specified user to host and demote the message sender to a guest role
+
+### Video URL Changes
+
+When the server receives a URL change request, it will alert all users in the current session that there is a new video URL
+
+### Chat Messages
+
+When the server receives a chat message, it will send the contents to all other users in the session
+
+### Chat Message Removal
+
+When the server receives a chat message removal request, it will verify that the sender of the message was the host and if so, remove the specified chat message for all users.
