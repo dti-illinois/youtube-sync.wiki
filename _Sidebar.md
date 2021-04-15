@@ -2,7 +2,7 @@
 
 [Wiki Homepage](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki)
 
-### Code Documentation
+### Python Code Documentation
 
 * [app.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/app.py)
 * [The users Variable](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/The-Users-Variable)
