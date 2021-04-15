@@ -9,7 +9,7 @@ As of now, the video player can support up to 4 people watching at the same time
 Future features include websockets functionality to reduce server load and a built-in chat.
 
 ## Wiki Table of Contents
-### Python Code
+### Python Code Documentation
 * [app.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/app.py) - main Python script to run Flask webserver, handle websockets request, and manage users
 * [The users Variable](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/The-Users-Variable) - stores a list of current users and information about them
 * [logger.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/logger.py) - Python script to handle logging data to a .log file
