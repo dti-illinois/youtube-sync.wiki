@@ -9,3 +9,8 @@
 * [logger.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/logger.py)
 * [validation.py](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/validation.py)
 * [The HandleMessage function](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/The-HandleMessage-function)
+
+### JavaScript Code Documentation
+* video-player.js
+* video-join-page.js
+* MessageHandler.js
