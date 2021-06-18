@@ -17,6 +17,6 @@ Future features include websockets functionality to reduce server load and a bui
 * [The HandleMessage function](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/The-HandleMessage-function) - Handles all server-side WebSockets messages
 
 ### JavaScript Code Documentation
-* video-player.js - The main page of the application where the video runs. Sends data to the server
+* [video-player.js](https://github.com/dti-illinois/youtube-sync/wiki/video-player.js) - The main page of the application where the video runs. Sends data to the server
 * video-join-page.js - The page where users log in to a session and choose their username
 * MessageHandler.js - Handles received websockets messages from the server
