@@ -11,6 +11,6 @@
 * [The HandleMessage function](https://github.com/IllinoisTechServicesSRTILab/youtube-sync/wiki/The-HandleMessage-function)
 
 ### JavaScript Code Documentation
-* video-player.js
+* [video-player.js](https://github.com/dti-illinois/youtube-sync/wiki/video-player.js)
 * video-join-page.js
 * MessageHandler.js
